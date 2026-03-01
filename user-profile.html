@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - SIWIC Score</title>
+    <link rel="stylesheet" href="user-profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>SIWIC</h2>
+                <p class="sidebar-tagline">Network is Networth</p>
+            </div>
+            
+            <div class="user-profile-section">
+                <div class="user-avatar">GR</div>
+                <h3 class="user-name">Gayathri Reddy</h3>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-trophy"></i>
+                    <span>Leaderboard</span>
+                </a>
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-user"></i>
+                    <span>User Profile</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-link"></i>
+                    <span>Link Social Media</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-question-circle"></i>
+                    <span>FAQ</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <a href="#" class="footer-link">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Privacy Policy</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <div class="page-header">
+                <div class="header-security">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Your data is secure and private</span>
+                </div>
+                <button class="btn btn-outline">Contact Support</button>
+            </div>
+
+            <!-- Content -->
+            <div class="content-inner">
+                <!-- Page Title -->
+                <div class="profile-header">
+                    <h1>User Profile</h1>
+                    <span class="badge badge-success">
+                      <i class="fas fa-check-circle"></i> Active Account
+                    </span>
+                </div>
+                <p class="page-subtitle">Manage your SIWIK profile and connected social media accounts</p>
+
+                <!-- Profile Completion Card -->
+                <div class="card completion-card">
+                    <div class="card-content">
+                        <div class="completion-header">
+                            <div>
+                                <h3 class="completion-title">Profile Completion</h3>
+                                <p class="completion-subtitle">Complete your profile to get accurate SIWIK Score</p>
+                            </div>
+                            <div class="completion-percentage">
+                                <div class="percentage-value">62%</div>
+                                <div class="percentage-label">Complete</div>
+                            </div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 62%"></div>
+                        </div>
+                        <div class="completion-badges">
+                            <span class="badge badge-warning">
+                                <i class="fas fa-exclamation-circle"></i> Connect 3 more platforms
+                            </span>
+                            <span class="badge badge-warning">
+                                <i class="fas fa-exclamation-circle"></i> Verify phone number
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Grid -->
+                <div class="profile-grid">
+                    <!-- Left Column -->
+                    <div class="profile-left">
+                        <!-- User Info Card -->
+                        <div class="card">
+                            <div class="card-content text-center">
+                                <div class="user-avatar-large">GR</div>
+                                <h2 class="user-name-large">Gayathri Reddy</h2>
+                                <p class="user-email">gayathri@example.com</p>
+                                <button class="btn btn-outline btn-full">Edit Profile</button>
+                            </div>
+                        </div>
+
+                        <!-- SIWIK Score Card -->
+                        <div class="card">
+                            <div class="card-header">
+                                <h3>
+                                    <i class="fas fa-chart-line"></i> Your SIWIK Score
+                                </h3>
+                            </div>
+                            <div class="card-content">
+                                <!-- Score Gauge -->
+                                <div class="score-gauge-container">
+                                    <svg class="score-gauge" viewBox="0 0 200 120">
+                                        <!-- Background Arc -->
+                                        <path d="M 20 100 A 80 80 0 0 1 180 100" 
+                                              fill="none" 
+                                              stroke="#e5e7eb" 
+                                              stroke-width="16" 
+                                              stroke-linecap="round"/>
+                                        <!-- Colored Arc -->
+                                        <path id="scoreArc" 
+                                              d="M 20 100 A 80 80 0 0 1 180 100" 
+                                              fill="none" 
+                                              stroke="#84CC16" 
+                                              stroke-width="16" 
+                                              stroke-linecap="round"
+                                              stroke-dasharray="251.2"
+                                              stroke-dashoffset="62.8"/>
+                                        <!-- Center Dot -->
+                                        <circle cx="100" cy="100" r="4" fill="#374151"/>
+                                    </svg>
+                                    <div class="score-value">745</div>
+                                    <div class="score-max">out of 1000</div>
+                                    <div id="scoreNeedle" class="score-needle"></div>
+                                </div>
+                                
+                                <div class="score-label score-very-good">Very Good</div>
+                                
+                                <div class="score-ranges">
+                                    <div class="score-range">
+                                        <span class="range-dot poor"></span>
+                                        <span>0-300</span>
+                                    </div>
+                                    <div class="score-range">
+                                        <span class="range-dot fair"></span>
+                                        <span>301-500</span>
+                                    </div>
+                                    <div class="score-range">
+                                        <span class="range-dot good"></span>
+                                        <span>501-700</span>
+                                    </div>
+                                    <div class="score-range">
+                                        <span class="range-dot very-good"></span>
+                                        <span>701-850</span>
+                                    </div>
+                                    <div class="score-range">
+                                        <span class="range-dot excellent"></span>
+                                        <span>851-1000</span>
+                                    </div>
+                                </div>
+
+                                <div class="score-details">
+                                    <div class="score-detail-row">
+                                        <span>Last updated</span>
+                                        <span>2 hours ago</span>
+                                    </div>
+                                    <div class="score-detail-row">
+                                        <span>Change (7 days)</span>
+                                        <span class="score-change-positive">
+                                            <i class="fas fa-arrow-up"></i> +12 points
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="profile-right">
+                        <!-- Social Media Connections -->
+                        <div class="card">
+                            <div class="card-header">
+                                <h3>Connected Social Media Accounts</h3>
+                                <p class="card-subtitle">Link your social media accounts to calculate your SIWIK Score</p>
+                            </div>
+                            <div class="card-content">
+                                <div class="platform-list">
+                                    <!-- Instagram - Connected -->
+                                    <div class="platform-item">
+                                        <div class="platform-info">
+                                            <div class="platform-icon-box instagram">
+                                                <i class="fab fa-instagram"></i>
+                                            </div>
+                                            <div class="platform-details">
+                                                <div class="platform-name">
+                                                    Instagram
+                                                    <i class="fas fa-check-circle platform-verified"></i>
+                                                </div>
+                                                <div class="platform-username">@gayathri_reddy</div>
+                                            </div>
+                                        </div>
+                                        <div class="platform-actions">
+                                            <span class="badge badge-success">Connected</span>
+                                            <button class="btn btn-ghost btn-sm">Disconnect</button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Facebook - Not Connected -->
+                                    <div class="platform-item">
+                                        <div class="platform-info">
+                                            <div class="platform-icon-box facebook">
+                                                <i class="fab fa-facebook"></i>
+                                            </div>
+                                            <div class="platform-details">
+                                                <div class="platform-name">Facebook</div>
+                                                <div class="platform-username">Not connected</div>
+                                            </div>
+                                        </div>
+                                        <div class="platform-actions">
+                                            <button class="btn btn-primary btn-sm" onclick="openConnectionModal('Facebook')">Connect Now</button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Twitter - Not Connected -->
+                                    <div class="platform-item">
+                                        <div class="platform-info">
+                                            <div class="platform-icon-box twitter">
+                                                <i class="fab fa-twitter"></i>
+                                            </div>
+                                            <div class="platform-details">
+                                                <div class="platform-name">Twitter</div>
+                                                <div class="platform-username">Not connected</div>
+                                            </div>
+                                        </div>
+                                        <div class="platform-actions">
+                                            <button class="btn btn-primary btn-sm" onclick="openConnectionModal('Twitter')">Connect Now</button>
+                                        </div>
+                                    </div>
+
+                                    <!-- YouTube - Not Connected -->
+                                    <div class="platform-item">
+                                        <div class="platform-info">
+                                            <div class="platform-icon-box youtube">
+                                                <i class="fab fa-youtube"></i>
+                                            </div>
+                                            <div class="platform-details">
+                                                <div class="platform-name">YouTube</div>
+                                                <div class="platform-username">Not connected</div>
+                                            </div>
+                                        </div>
+                                        <div class="platform-actions">
+                                            <button class="btn btn-primary btn-sm" onclick="openConnectionModal('YouTube')">Connect Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Profile Verification -->
+                        <div class="card">
+                            <div class="card-header">
+                                <h3>Profile Verification</h3>
+                                <p class="card-subtitle">Verify your contact information for account security</p>
+                            </div>
+                            <div class="card-content">
+                                <div class="platform-list">
+                                    <!-- Email Verification -->
+                                    <div class="platform-item">
+                                        <div class="platform-info">
+                                            <div class="platform-icon-box email">
+                                                <i class="fas fa-envelope"></i>
+                                            </div>
+                                            <div class="platform-details">
+                                                <div class="platform-name">
+                                                    Email Address
+                                                    <i class="fas fa-check-circle platform-verified"></i>
+                                                </div>
+                                                <div class="platform-username">gayathri@example.com</div>
+                                            </div>
+                                        </div>
+                                        <span class="badge badge-success">Verified</span>
+                                    </div>
+
+                                    <!-- Phone Verification -->
+                                    <div class="platform-item">
+                                        <div class="platform-info">
+                                            <div class="platform-icon-box phone">
+                                                <i class="fas fa-phone"></i>
+                                            </div>
+                                            <div class="platform-details">
+                                                <div class="platform-name">Phone Number</div>
+                                                <div class="platform-username">Not verified</div>
+                                            </div>
+                                        </div>
+                                        <button class="btn btn-primary btn-sm" onclick="verifyPhone()">Verify Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Connection Modal -->
+    <div id="connection-modal" class="modal">
+        <div class="modal-overlay" onclick="closeConnectionModal()"></div>
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3>Connect <span id="platform-name">Facebook</span></h3>
+                <button class="modal-close" onclick="closeConnectionModal()">×</button>
+            </div>
+            <div class="modal-content">
+                <!-- Step 1: Username Check -->
+                <div id="step-username" class="connection-step active">
+                    <div class="step-indicator">Step 1 of 3</div>
+                    <p class="step-description">Enter your user ID to check availability</p>
+                    
+                    <div class="form-group">
+                        <label>User ID</label>
+                        <input type="text" id="username-input" placeholder="Enter your user ID">
+                    </div>
+                    
+                    <div id="availability-result" class="availability-check" style="display: none;">
+                        <i class="fas fa-check-circle"></i>
+                        <span>User ID is available! You can proceed to verification.</span>
+                    </div>
+                    
+                    <button class="btn btn-primary btn-full" onclick="checkUsername()">Check Availability</button>
+                </div>
+
+                <!-- Step 2: Email Verification -->
+                <div id="step-email" class="connection-step">
+                    <div class="step-indicator">Step 2 of 3</div>
+                    <p class="step-description">Verify your email address</p>
+                    
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="email-input" placeholder="Enter your email">
+                    </div>
+                    
+                    <button class="btn btn-primary btn-full" onclick="sendEmailOTP()">Send OTP</button>
+                    
+                    <div id="email-otp-section" class="otp-section" style="display: none;">
+                        <label>Enter 6-digit OTP</label>
+                        <div class="otp-inputs">
+                            <input type="text" class="otp-input" maxlength="1" oninput="moveToNext(this, 1)">
+                            <input type="text" class="otp-input" maxlength="1" oninput="moveToNext(this, 2)">
+                            <input type="text" class="otp-input" maxlength="1" oninput="moveToNext(this, 3)">
+                            <input type="text" class="otp-input" maxlength="1" oninput="moveToNext(this, 4)">
+                            <input type="text" class="otp-input" maxlength="1" oninput="moveToNext(this, 5)">
+                            <input type="text" class="otp-input" maxlength="1" oninput="moveToNext(this, 6)">
+                        </div>
+                        <button class="btn btn-primary btn-full" onclick="verifyEmailOTP()">Verify Email</button>
+                        <button class="btn btn-link" onclick="resendOTP('email')">Resend OTP</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Phone Verification -->
+                <div id="step-phone" class="connection-step">
+                    <div class="step-indicator">Step 3 of 3</div>
+                    <p class="step-description">Verify your phone number</p>
+                    
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" id="phone-input" placeholder="Enter your phone number">
+                    </div>
+                    
+                    <button class="btn btn-primary btn-full" onclick="sendPhoneOTP()">Send OTP</button>
+                    
+                    <div id="phone-otp-section" class="otp-section" style="display: none;">
+                        <label>Enter 6-digit OTP</label>
+                        <div class="otp-inputs">
+                            <input type="text" class="otp-input" maxlength="1" oninput="moveToNext(this, 1)">
+                            <input type="text" class="otp-input" maxlength="1" oninput="moveToNext(this, 2)">
+                            <input type="text" class="otp-input" maxlength="1" oninput="moveToNext(this, 3)">
+                            <input type="text" class="otp-input" maxlength="1" oninput="moveToNext(this, 4)">
+                            <input type="text" class="otp-input" maxlength="1" oninput="moveToNext(this, 5)">
+                            <input type="text" class="otp-input" maxlength="1" oninput="moveToNext(this, 6)">
+                        </div>
+                        <button class="btn btn-primary btn-full" onclick="verifyPhoneOTP()">Verify Phone & Complete</button>
+                        <button class="btn btn-link" onclick="resendOTP('phone')">Resend OTP</button>
+                    </div>
+                </div>
+
+                <!-- Step 4: Success -->
+                <div id="step-success" class="connection-step">
+                    <div class="success-animation">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 style="text-align: center;">Successfully Connected!</h3>
+                    <p style="text-align: center; color: #6B7280;">Your <span id="platform-name-success">Facebook</span> account has been successfully connected to your SIWIK profile.</p>
+                    <button class="btn btn-primary btn-full" onclick="closeConnectionModal()">Done</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="user-profile.js"></script>
+</body>
+</html>
